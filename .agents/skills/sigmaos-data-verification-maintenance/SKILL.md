@@ -1,6 +1,6 @@
 ---
 name: sigmaos-data-verification-maintenance
-description: Maintain SigmaOS-data-verification (system): data verification model.
+description: "Maintain SigmaOS-data-verification (system): data verification model."
 ---
 
 # SigmaOS-data-verification Maintenance & Parity Skill
