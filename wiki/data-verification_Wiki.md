@@ -4,7 +4,7 @@ data verification model
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-data-verification`
 - **Maturity:** Implemented
 - **Language:** rust
 
